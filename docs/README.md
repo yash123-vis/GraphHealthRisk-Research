@@ -1,11 +1,5 @@
 # GraphHealthRisk-Research 🏥
 
-### Graph Neural Networks | Healthcare Risk Prediction | Uncertainty Quantification
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.10%2B-blue?logo=python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)" />   \<img src="[https://img.shields.io/badge/Framework-PyTorch%20Geometric-red](https://img.shields.io/badge/Framework-PyTorch%20Geometric-red)" />   \<img src="[https://img.shields.io/badge/Domain-Healthcare%20AI-purple](https://img.shields.io/badge/Domain-Healthcare%20AI-purple)" />   \<img src="[https://img.shields.io/badge/Focus-Graph%20Learning-green](https://img.shields.io/badge/Focus-Graph%20Learning-green)" /> \</p>
-
----
-
 ## About the Project
 
 GraphHealthRisk-Research is an independent research project exploring graph-based machine learning for healthcare risk prediction and uncertainty quantification.
